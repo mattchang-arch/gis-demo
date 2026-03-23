@@ -1,0 +1,19 @@
+app = 'gis-demo-api'
+primary_region = 'nrt'
+
+[build]
+
+[env]
+  CORS_ORIGINS = "https://gis-demo.pages.dev,https://gis-weather-demo.pages.dev"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = 'stop'
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[vm]]
+  memory = '256mb'
+  cpu_kind = 'shared'
+  cpus = 1
